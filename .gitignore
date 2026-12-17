@@ -1,0 +1,11 @@
+node_modules/
+
+# Environment files
+.env
+.env.*
+
+# CDK Terrain / Terraform (state files can contain secrets)
+cdktf.out/
+.terraform/
+*.tfstate
+*.tfstate.*
