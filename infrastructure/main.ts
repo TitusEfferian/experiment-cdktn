@@ -1,14 +1,6 @@
-import { Construct } from "constructs";
-import { App, TerraformStack } from "cdktn";
-
-class MyStack extends TerraformStack {
-  constructor(scope: Construct, id: string) {
-    super(scope, id);
-
-    // define resources here
-  }
-}
+import { App } from "cdktn";
+import { HelloWorldStack } from "./hello-world-stack";
 
 const app = new App();
-new MyStack(app, "infrastructure");
+new HelloWorldStack(app, "infrastructure");
 app.synth();

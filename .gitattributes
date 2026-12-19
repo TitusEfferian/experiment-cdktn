@@ -1,0 +1,2 @@
+# Shell scripts are shipped to Linux as EC2 user data: always LF.
+*.sh text eol=lf
