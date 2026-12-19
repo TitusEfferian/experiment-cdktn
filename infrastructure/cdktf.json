@@ -1,0 +1,17 @@
+{
+  "$schema": "https://raw.githubusercontent.com/open-constructs/cdk-terrain/v0.25.2/cdktf.schema.json",
+  "language": "typescript",
+  "app": "npx tsx main.ts",
+  "projectId": "209cef25-4e0b-4488-8c15-2ccc8010a65b",
+  "sendCrashReports": "false",
+  "targetVersions": {
+    "terraform": ">=1.5.7"
+  },
+  "sendUsageTelemetry": "false",
+  "terraformProviders": [],
+  "terraformModules": [],
+  "context": {
+    "failOnConstructsOutsideOfStacks": "true",
+    "canonicalAssetHashes": "true"
+  }
+}
