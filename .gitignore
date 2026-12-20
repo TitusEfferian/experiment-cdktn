@@ -3,6 +3,7 @@ node_modules/
 # Environment files
 .env
 .env.*
+!.env.example
 
 # CDK Terrain / Terraform (state files can contain secrets)
 cdktf.out/
